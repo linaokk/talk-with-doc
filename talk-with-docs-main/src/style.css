@@ -1,0 +1,151 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  --td-font-family: 'JetBrains Mono', '幼圆' !important;
+  --td-brand-color: white !important;
+  --table-border: 1px solid var(--td-gray-color-12);
+}
+
+body {
+  color: rgb(213, 213, 213);
+  background-color: #1e1e1e;
+  font-family: 'JetBrains Mono', '幼圆' !important;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  background: var(--td-gray-color-5);
+}
+
+::-webkit-scrollbar-track {
+  border-radius: 0;
+  background: var(--td-gray-color-5);
+}
+
+html[theme-mode='dark'] ::-webkit-scrollbar-thumb {
+  background: var(--td-gray-color-10);
+}
+
+html[theme-mode='dark'] ::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+pre {
+  background-color: var(--td-gray-color-12);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 10px 0px;
+  overflow-x: scroll;
+}
+
+code {
+  background-color: var(--td-brand-color-6);
+  padding: 0px 8px;
+  border-radius: 2px;
+}
+
+pre > code {
+  background-color: transparent !important;
+}
+
+p a {
+  text-decoration: underline !important;
+  color: var(--td-warning-color-7);
+}
+
+li a {
+  text-decoration: underline !important;
+  color: var(--td-warning-color-7);
+}
+
+ul a {
+  text-decoration: underline !important;
+  color: var(--td-warning-color-7);
+}
+
+
+.t-dialog__ctx .t-dialog{
+  padding-right: 12px;
+  padding-top: 15px;
+}
+.t-dialog__header{
+  padding-bottom: 15px;
+}
+
+
+table {
+  width: 100%;
+  border: var(--table-border);
+  border-radius: 10px;
+}
+
+th,
+td {
+  border-top: var(--table-border) ;
+  border-right: var(--table-border);
+  padding: 5px 0px;
+}
+
+th {
+  padding: 7px 0px;
+  background-color: var(--td-success-color-5);
+}
+
+tr:nth-child(2n) {
+  background-color: var(--td-gray-color-12);
+}
+
+.t-upload__card-item {
+  width: 100%;
+}
+
+.t-upload__card-item > .t-upload__image-add {
+  width: 100%;
+}
+
+.t-upload__card-content {
+  width: 100%;
+}
+
+.t-input-adornment__text {
+  padding: 0px 17px;
+}
+
+#chatContainer img {
+  width: 500px !important;
+  height: auto !important;
+  margin: 10px 0px;
+}
+
+.t-dialog img {
+  width: 300px !important;
+  height: auto !important;
+  margin: 10px 0px;
+}
+
+.t-dialog p {
+  margin: 5px;
+}
+
+.t-dialog h1 {
+  color: var(--td-gray-color-1);
+  font-size: 18px;
+  margin: 10px 0px !important;
+  font-weight: 600;
+}
+
+.t-dialog h2 {
+  color: var(--td-gray-color-1);
+  font-size: 14px;
+  margin: 10px 0px !important;
+  font-weight: 600;
+}
+
